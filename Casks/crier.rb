@@ -1,6 +1,6 @@
 cask "crier" do
-  version "0.4.0"
-  sha256 "baed1629bd0fe92f7697d995153e9fd0a6bef3626eb0fd91b2fa6fdf50689c9a"
+  version "0.5.0"
+  sha256 "7500e28e076c9f23aaae51cdca4e027f7ec7a6a9b75e19d9e479596a842b73cf"
 
   url "https://github.com/dcadolph/crier/releases/download/v#{version}/crier_v#{version}_macos_universal.zip"
   name "Crier"
