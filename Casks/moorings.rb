@@ -1,6 +1,6 @@
 cask "moorings" do
-  version "1.26.0"
-  sha256 "0131b826844cc6b6feff68012ecc475b9afd34d64b3d5e3c56d86acb37ee52cf"
+  version "1.26.1"
+  sha256 "86d887d1bc22716a55ff59e8f56011ef1c2d99a0268053ccc4c9ac7cd733c31f"
 
   url "https://github.com/dcadolph/moorings/releases/download/v#{version}/moorings_v#{version}_macos_universal.zip"
   name "Moorings"
