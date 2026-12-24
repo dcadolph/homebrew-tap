@@ -1,6 +1,6 @@
 cask "whotoask-app" do
-  version "5.2.1"
-  sha256 "ca5117537d7273edb7d5778e0523b5d701d71cac8474b98a6ca2a002453bbd86"
+  version "5.2.2"
+  sha256 "fe35066999bd90ba1d6195f4a5ddfc3216b3a33538f749ea8fe46d4063514ed5"
 
   url "https://github.com/dcadolph/whotoask/releases/download/v#{version}/WhoToAsk_#{version}_macos_universal.zip"
   name "WhoToAsk"
